@@ -1,6 +1,6 @@
 ![title](https://img.shields.io/badge/software%20engineer%20%26%20security%20enthusiast-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
-> CS student @ USTHB · Full-stack development, virtual infrastructure & security · Learning in public.
+> CS student @ USTHB · Full-stack development, cloud · Learning in public.
 
 ---
 
