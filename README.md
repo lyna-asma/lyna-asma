@@ -16,7 +16,7 @@
 ![Python](https://img.shields.io/badge/Python-1e2a3a?style=flat-square&logo=python&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1e2a3a?style=flat-square&logo=sqlalchemy&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![Wazuh](https://img.shields.io/badge/Wazuh-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
-![OPNsense](https://img.shields.io/badge/OPNsense-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
+![OPNsense](https://img.shields.io/badge/OPNsense-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1a1a1a&color=1a1a1a)
 ![Proxmox](https://img.shields.io/badge/Proxmox-1e2a3a?style=flat-square&logo=proxmox&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1a1a1a?style=flat-square&logo=tailwindcss&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
