@@ -25,13 +25,6 @@
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1e2a3a?style=flat-square&logo=sqlalchemy&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ---
 
-
-![Wazuh](https://img.shields.io/badge/Wazuh-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
-![OPNsense](https://img.shields.io/badge/OPNsense-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1a1a1a&color=1a1a1a)
-![Proxmox](https://img.shields.io/badge/Proxmox-1e2a3a?style=flat-square&logo=proxmox&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
----
-
-
 ![React](https://img.shields.io/badge/React-1e2a3a?style=flat-square&logo=react&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![Next.js](https://img.shields.io/badge/Next.js-1e2a3a?style=flat-square&logo=nextdotjs&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
@@ -39,6 +32,12 @@
 ![Redux](https://img.shields.io/badge/Redux-1a1a1a?style=flat-square&logo=redux&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ![Vite](https://img.shields.io/badge/Vite-1a1a1a?style=flat-square&logo=vite&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ![Vitest](https://img.shields.io/badge/Vitest-1a1a1a?style=flat-square&logo=vitest&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
+---
+
+
+![Wazuh](https://img.shields.io/badge/Wazuh-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
+![OPNsense](https://img.shields.io/badge/OPNsense-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1a1a1a&color=1a1a1a)
+![Proxmox](https://img.shields.io/badge/Proxmox-1e2a3a?style=flat-square&logo=proxmox&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ---
 
 ![stats](https://img.shields.io/badge/github%20stats-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
