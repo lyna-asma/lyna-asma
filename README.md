@@ -1,7 +1,6 @@
 
 
-<img src="./7chicha.gif" alt="7chicha" width="10%" style="border-radius:50px;" />
-![title](https://img.shields.io/badge/software%20engineer%20%26%20devops%20enthusiast-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
+<h1><img src="./7chicha.gif" alt="" width="40" height="40" style="border-radius:50%; object-fit:cover; vertical-align:middle;" /> Software Engineer &amp; DevOps Enthusiast</h1>
 
 > CS student @ USTHB · Learning in public.
 > Interested in Web Development and Operations · Networking
