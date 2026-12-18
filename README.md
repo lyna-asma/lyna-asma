@@ -17,8 +17,6 @@
 ![Antigravity](https://img.shields.io/badge/Google%20Antigravity-1a1a1a?style=flat-square&logo=google&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-1a1a1a?style=flat-square&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ---
----
-![Less Often Used](https://img.shields.io/badge/tools%20%26%20technologies%20i'm%20familiar%20with-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
 ![SQLite](https://img.shields.io/badge/SQLite-1a1a1a?style=flat-square&logo=sqlite&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1a1a1a?style=flat-square&logo=mongodb&logoColor=666&labelColor=1a1a1a&color=1a1a1a)
@@ -27,16 +25,12 @@
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-1e2a3a?style=flat-square&logo=sqlalchemy&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ---
 
----
-![Familiar With](https://img.shields.io/badge/tools%20%26%20technologies%20i'm%20familiar%20with-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![OPNsense](https://img.shields.io/badge/OPNsense-1e2a3a?style=flat-square&logoColor=4a9eff&labelColor=1a1a1a&color=1a1a1a)
 ![Proxmox](https://img.shields.io/badge/Proxmox-1e2a3a?style=flat-square&logo=proxmox&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ---
 
----
-![For Frontend](https://img.shields.io/badge/tools%20%26%20technologies%20i'm%20familiar%20with-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
 ![React](https://img.shields.io/badge/React-1e2a3a?style=flat-square&logo=react&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
 ![Next.js](https://img.shields.io/badge/Next.js-1e2a3a?style=flat-square&logo=nextdotjs&logoColor=4a9eff&labelColor=1e2a3a&color=1e2a3a)
