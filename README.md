@@ -1,4 +1,4 @@
-![title](https://img.shields.io/badge/software%20engineer%20%26%20security%20enthusiast-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
+![title](https://img.shields.io/badge/software%20engineer%20%26%20devops%20enthusiast-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
 > CS student @ USTHB · Learning in public.
 > Interested in Web Development and Operations · Networking
