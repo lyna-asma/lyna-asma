@@ -1,43 +1,51 @@
 ![title](https://img.shields.io/badge/software%20engineer%20%26%20security%20enthusiast-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
 > CS student @ USTHB · Learning in public.
-> Interested in Web Development and Operations . Networking 
+> Interested in Web Development and Operations · Networking
 
 ---
-![Most Used](https://img.shields.io/badge/tools%20%26%20technologies%20i'm%20familiar%20with-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff&labelColor=339933&color=339933)
-![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=fff&labelColor=000&color=000)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=fff&labelColor=336791&color=336791)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=1a1a1a&labelColor=C5F74F&color=C5F74F)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff&labelColor=2496ED&color=2496ED)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=fff&labelColor=2088FF&color=2088FF)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111&labelColor=FCC624&color=FCC624)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff&labelColor=F05032&color=F05032)
-![Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=fff&labelColor=4285F4&color=4285F4)
-![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-6F42C1?style=flat-square&logoColor=fff&labelColor=6F42C1&color=6F42C1)
----
+![Tools and Technologies](https://img.shields.io/badge/tools%20%26%20technologies-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
 
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=fff&labelColor=003B57&color=003B57)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff&labelColor=47A248&color=47A248)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=fff&labelColor=009688&color=009688)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff&labelColor=3776AB&color=3776AB)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=fff&labelColor=D71F00&color=D71F00)
----
+### Frontend
+![React](https://img.shields.io/badge/React-397B83?style=flat-square&logo=react&logoColor=fff&labelColor=397B83&color=397B83)
+![Next.js](https://img.shields.io/badge/Next.js-44414B?style=flat-square&logo=nextdotjs&logoColor=fff&labelColor=44414B&color=44414B)
+![JavaScript](https://img.shields.io/badge/JavaScript-8A7841?style=flat-square&logo=javascript&logoColor=fff&labelColor=8A7841&color=8A7841)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-397C82?style=flat-square&logo=tailwindcss&logoColor=fff&labelColor=397C82&color=397C82)
+![Redux](https://img.shields.io/badge/Redux-655477?style=flat-square&logo=redux&logoColor=fff&labelColor=655477&color=655477)
+![Vite](https://img.shields.io/badge/Vite-776A9B?style=flat-square&logo=vite&logoColor=fff&labelColor=776A9B&color=776A9B)
+![Vitest](https://img.shields.io/badge/Vitest-667B4E?style=flat-square&logo=vitest&logoColor=fff&labelColor=667B4E&color=667B4E)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111&labelColor=61DAFB&color=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff&labelColor=000&color=000)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111&labelColor=F7DF1E&color=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff&labelColor=06B6D4&color=06B6D4)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=fff&labelColor=764ABC&color=764ABC)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=fff&labelColor=646CFF&color=646CFF)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=fff&labelColor=6E9F18&color=6E9F18)
----
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-47704F?style=flat-square&logo=nodedotjs&logoColor=fff&labelColor=47704F&color=47704F)
+![Express](https://img.shields.io/badge/Express-4B4B4B?style=flat-square&logo=express&logoColor=fff&labelColor=4B4B4B&color=4B4B4B)
+![FastAPI](https://img.shields.io/badge/FastAPI-39766F?style=flat-square&logo=fastapi&logoColor=fff&labelColor=39766F&color=39766F)
+![Python](https://img.shields.io/badge/Python-4D6882?style=flat-square&logo=python&logoColor=fff&labelColor=4D6882&color=4D6882)
 
+### Databases & ORMs
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4C6680?style=flat-square&logo=postgresql&logoColor=fff&labelColor=4C6680&color=4C6680)
+![SQLite](https://img.shields.io/badge/SQLite-405C73?style=flat-square&logo=sqlite&logoColor=fff&labelColor=405C73&color=405C73)
+![MongoDB](https://img.shields.io/badge/MongoDB-4F745B?style=flat-square&logo=mongodb&logoColor=fff&labelColor=4F745B&color=4F745B)
+![Drizzle](https://img.shields.io/badge/Drizzle-77834F?style=flat-square&logo=drizzle&logoColor=fff&labelColor=77834F&color=77834F)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-8A584F?style=flat-square&logo=sqlalchemy&logoColor=fff&labelColor=8A584F&color=8A584F)
 
-![Wazuh](https://img.shields.io/badge/Wazuh-00A9E0?style=flat-square&logo=wazuh&logoColor=fff&labelColor=00A9E0&color=00A9E0)
-![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=fff&labelColor=D94F00&color=D94F00)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=fff&labelColor=E57000&color=E57000)
+### DevOps & Deployment
+![Docker](https://img.shields.io/badge/Docker-426A85?style=flat-square&logo=docker&logoColor=fff&labelColor=426A85&color=426A85)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-4D6682?style=flat-square&logo=githubactions&logoColor=fff&labelColor=4D6682&color=4D6682)
+![Linux](https://img.shields.io/badge/Linux-82764A?style=flat-square&logo=linux&logoColor=fff&labelColor=82764A&color=82764A)
+![Vercel](https://img.shields.io/badge/Vercel-44414B?style=flat-square&logo=vercel&logoColor=fff&labelColor=44414B&color=44414B)
+![Render](https://img.shields.io/badge/Render-4B7168?style=flat-square&logo=render&logoColor=fff&labelColor=4B7168&color=4B7168)
+
+### Developer Tools & Automation
+![Git](https://img.shields.io/badge/Git-80584F?style=flat-square&logo=git&logoColor=fff&labelColor=80584F&color=80584F)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4D6682?style=flat-square&logo=google&logoColor=fff&labelColor=4D6682&color=4D6682)
+![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-655477?style=flat-square&logoColor=fff&labelColor=655477&color=655477)
+
+### Familiar with
+![Wazuh](https://img.shields.io/badge/Wazuh-397083?style=flat-square&logo=wazuh&logoColor=fff&labelColor=397083&color=397083)
+![OPNsense](https://img.shields.io/badge/OPNsense-80584F?style=flat-square&logo=opnsense&logoColor=fff&labelColor=80584F&color=80584F)
+![Proxmox](https://img.shields.io/badge/Proxmox-80634F?style=flat-square&logo=proxmox&logoColor=fff&labelColor=80634F&color=80634F)
+
 ---
 
 ![stats](https://img.shields.io/badge/github%20stats-2a1a22?style=for-the-badge&logo=github&logoColor=e8b4c8&labelColor=2a1a22&color=2a1a22)
