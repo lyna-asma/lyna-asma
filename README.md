@@ -1,11 +1,8 @@
+        |、           > CS student @ USTHB · Learning in public.
+       (˚ˎ 。7        > Interested in Web Development and Operations · Networking
+        |、˜〵          
+        じしˍ,)ノ
 
-.                    :giphy_transparent: ╱|、
-                          (˚ˎ 。7  
-                           |、˜〵          
-                          じしˍ,)ノ
-
-> CS student @ USTHB · Learning in public.
-> Interested in Web Development and Operations · Networking
 
 ---
 
